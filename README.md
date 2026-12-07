@@ -82,6 +82,7 @@ Finished size, fabric to cut, floss to buy, and printable grids.
 - [Yarn Tree Stitches to Inches Chart](https://www.yarntree.com/063count.htm) - Table of finished design sizes for stitch counts on fabrics from 6 to 36 count, also as a PDF.
 - [Zweigart Downloads](https://www.zweigart.de/downloads/) - Catalogue, color range and free embroidery designs (PDF) from the German weaver of Aida, evenweave and linen needlework fabrics.
 - [Craft Yarn Council Standard Yarn Weight System](https://www.craftyarncouncil.com/standards/yarn-weight-system) - The standard yarn weight categories from lace to jumbo, with typical knit and crochet gauge ranges and recommended needle and hook sizes.
+- [Seller Tool Shed Yarn Calculator](https://sellertoolshed.com/yarn-calculator/) - Estimates yarn length and skein count from a weighed swatch, the planned project dimensions and the yarn label.
 
 ## Chart Readers and File Formats
 
