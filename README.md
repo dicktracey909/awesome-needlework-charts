@@ -47,6 +47,7 @@ Colorwork and stitch-pattern charts for hand and machine knitting.
 - [Stitchmastery](https://www.stitchmastery.com/) - Paid desktop software for designing knitting charts, with customizable keys, repeat notes and generated written instructions. A demo mode is available.
 - [Stitch Painter](https://www.cochenille.com/stitch-painter/) - Cochenille Design Studio's paid grid charting software for knitting and other textile crafts.
 - [knitCompanion](https://www.knitcompanion.com/) - Pattern-following app that links to Ravelry, with row markers, highlights and notes on any pattern, including charts.
+- [KnitLog: Knitting Row Counter](https://apps.apple.com/us/app/knitlog-knitting-row-counter/id6842693879) - Free iOS knitting and crochet row counter for tracking rows, rounds, stitches and pattern repeats without signup or ads.
 - [knitPro](https://www.microrevolt.org/knitPro/) - Free, GPL-licensed web app from microRevolt that turns a GIF, JPEG or PNG into a grid for needlepoint, cross stitch and crochet (square stitches) or knitting (5:7 stitch proportions).
 - [Craft Yarn Council Knit Chart Symbols](https://www.craftyarncouncil.com/standards/knit-chart-symbols) - The yarn industry's standard symbols for knitting charts.
 
