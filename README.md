@@ -59,6 +59,7 @@ Patterns and color codes for Perler, Hama, Artkal and other fuse (melty) beads.
 - [Perler Projects](https://www.perler.com/blogs/projects) - The Perler brand's library of fuse bead projects.
 - [Hama Color Charts](https://www.hama.dk/en/pages/colour-chart) - Hama's official color charts for mini, midi and maxi beads (one color code across all three sizes) and Nova beads, with links to Hama's free patterns.
 - [BeadColors](https://beadcolors.eremes.xyz/) - Community-maintained color code tables for Hama, Perler, Artkal, Nabbi, Yant and Mard beads, with RGB, HSL and Lab values. The data is on [GitHub](https://github.com/maxcleme/beadcolors) (Go).
+- [Jiange](https://jiange.art/) - Turns a photo into a printable fuse bead pattern with MARD color codes and exact bead counts, and finds substitute bead colors by CIEDE2000 color difference. Free, no account, and the image is processed in the browser.
 
 ## Thread Color Charts
 
