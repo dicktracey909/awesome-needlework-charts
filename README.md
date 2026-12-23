@@ -84,6 +84,7 @@ Finished size, fabric to cut, floss to buy, and printable grids.
 - [Zweigart Downloads](https://www.zweigart.de/downloads/) - Catalogue, color range and free embroidery designs (PDF) from the German weaver of Aida, evenweave and linen needlework fabrics.
 - [Craft Yarn Council Standard Yarn Weight System](https://www.craftyarncouncil.com/standards/yarn-weight-system) - The standard yarn weight categories from lace to jumbo, with typical knit and crochet gauge ranges and recommended needle and hook sizes.
 - [Seller Tool Shed Yarn Calculator](https://sellertoolshed.com/yarn-calculator/) - Estimates yarn length and skein count from a weighed swatch, the planned project dimensions and the yarn label.
+- [crossstitchtool.com Time Calculator](https://crossstitchtool.com/cross-stitch-time-calculator/) - Estimates how many hours a cross stitch project will take and the date it will be finished, from the stitch count, your stitches per hour, hours per day and stitching days, with optional time for thread changes.
 
 ## Chart Readers and File Formats
 
