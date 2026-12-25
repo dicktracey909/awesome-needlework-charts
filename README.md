@@ -84,6 +84,7 @@ Finished size, fabric to cut, floss to buy, and printable grids.
 - [Zweigart Downloads](https://www.zweigart.de/downloads/) - Catalogue, color range and free embroidery designs (PDF) from the German weaver of Aida, evenweave and linen needlework fabrics.
 - [Craft Yarn Council Standard Yarn Weight System](https://www.craftyarncouncil.com/standards/yarn-weight-system) - The standard yarn weight categories from lace to jumbo, with typical knit and crochet gauge ranges and recommended needle and hook sizes.
 - [Seller Tool Shed Yarn Calculator](https://sellertoolshed.com/yarn-calculator/) - Estimates yarn length and skein count from a weighed swatch, the planned project dimensions and the yarn label.
+- [Z-AX Cross Stitch Floss Calculator](https://z-ax.com/crossstitch/tools/cross-stitch-floss-calculator/) - Estimates how many six-strand skeins to buy for one colour from its stitch count, the fabric count, Aida or evenweave over 2, the number of strands and a waste allowance, with the formula shown on the page.
 
 ## Chart Readers and File Formats
 
